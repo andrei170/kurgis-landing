@@ -370,8 +370,8 @@
       <p class="sb">Or call now, 24/7: <a href="tel:+16144684878" style="color:var(--navy);font-weight:700">614-GOT-HURT &middot; (614) 468-4878</a></p>
       <form id="leadForm" novalidate>
         <div class="frow">
-          <div class="field"><label for="nm">Name</label><input id="nm" type="text" required></div>
-          <div class="field"><label for="ph">Phone</label><input id="ph" type="tel" required></div>
+          <div class="field"><label for="nm">Name</label><input id="nm" type="text" required autocomplete="name" aria-required="true"></div>
+          <div class="field"><label for="ph">Phone</label><input id="ph" type="tel" required autocomplete="tel" aria-required="true"></div>
         </div>
         <div class="field"><label for="need">What type of case?</label>
           <select id="need"><option value="">Select</option><option>Car accident</option><option>Motorcycle accident</option><option>Truck accident</option><option>Pedestrian accident</option><option>Traumatic brain injury</option><option>Wrongful death</option><option>BWC / workers' comp</option><option>Uber / Lyft accident</option><option>Not sure, need a review</option></select>
